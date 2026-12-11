@@ -1,0 +1,9 @@
+{
+  "name": "Life XP – Personal Quest Tracker",
+  "short_name": "Life XP",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b1020",
+  "theme_color": "#111827",
+  "description": "Виконуй щоденні завдання, заробляй XP та підвищуй рівень."
+}
